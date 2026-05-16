@@ -2,6 +2,8 @@
 
 Most issues with the helper are caused by the helper not being allowed to run in the background. Without the helper, DNSCryptGUI can't communicate with the operating system.
 
+![alt](https://github.com/jamxor/DNSCryptGUI-OSX/blob/main/wiki_images/settings_tab_approval.png?raw=true)
+
 Other issues may due to the **Privacy & Security** settings on your machine. Navigate to **System Settings** -> **Privacy & Security** -> **Security** -> **Allow applications from**, and ensure its set to **App Store & Known Developers**
 
 # Proxy Service Error
