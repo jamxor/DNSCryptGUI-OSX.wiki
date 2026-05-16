@@ -27,3 +27,13 @@ For NXDOMAIN: /opt/homebrew/var/log/ns.log must exist
 Each of the log files needs to be readable and writable by at least the local user account (-rw-r--r--)
 
 ![alt](https://github.com/jamxor/DNSCryptGUI-OSX/blob/main/wiki_images/logs_tab.png?raw=true)
+
+# Resolvers
+
+You can use the resolvers screen to manually select the resolver you want. The filters are the top can help you choose by protocol and there is also a search function if you know the name of your favorite resolver. Once you've chosen your resolver, click on the **Apply selection** to save the changes.
+
+![alt](https://github.com/jamxor/DNSCryptGUI-OSX/blob/main/wiki_images/resolvers_tab.png?raw=true)
+
+If you want dnscrypt-proxy to choose the resolvers automatically again, click the **Auto-select** option and again, click **Apply selection**. The default option is Auto-select. 
+
+NOTE: The list of resolvers is automatically loaded by the app, which pulls them from `https://download.dnscrypt.info/resolvers-list/v3/`. The app then caches them onto the local disk to reduce load times and responsiveness within the UI. You can manually refresh the list by clicking the refresh arrow in the top right of the resolvers screen.
